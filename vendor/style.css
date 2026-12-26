@@ -1,0 +1,48 @@
+:root {
+  --ink: #17252a;
+  --line: #dfe7e6;
+  --accent: #0f6b66;
+}
+
+body {
+  color: var(--ink);
+  background: #fff;
+}
+
+.search { width: min(100%, 420px); }
+
+.btn-main,
+.btn-main:hover,
+.btn-main:disabled {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
+}
+
+.btn-main:hover { filter: brightness(1.15); }
+
+.drink,
+.group {
+  border: 1px solid var(--line);
+  border-radius: 10px;
+}
+
+.drink { overflow: hidden; }
+
+.drink img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+@media (min-width: 992px) {
+  .group {
+    position: sticky;
+    top: 1rem;
+  }
+}
+
+#group-list li {
+  padding: .5rem 0;
+  border-top: 1px solid var(--line);
+}
